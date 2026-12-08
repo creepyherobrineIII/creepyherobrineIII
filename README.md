@@ -23,7 +23,7 @@ I am currently an intern at the Companies and Intellectual Properties Commision 
 🌱 I’m currently learning ML/Data engineering principles, alongside strengthening my machine learning core principles (maths, stats, models and tuning) for roles in a corporate environment. My learning involves a commitment to constantly improve my skills through projects which involve datasets used by businesses in real-world scenarios. 
 
 
-🙏 I am actively looking for an entry-level role in ML Engineering or Data Engineering. If you are a recruiter seeing this, I hope you like what you see and that I gave you a bit of a chuckle.
+🙏 I am casually looking for an entry-level role in ML Engineering or Data Engineering. If you are a recruiter seeing this, I hope you like what you see and that I gave you a bit of a chuckle.
 
 📫 How to reach me: 
 
